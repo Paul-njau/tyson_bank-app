@@ -1,0 +1,8 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding: 50px; }
+.card { background: white; padding: 30px; border-radius: 10px; shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px; }
+input, textarea { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+.btn { width: 100%; padding: 10px; border: none; border-radius: 5px; cursor: pointer; color: white; font-weight: bold; }
+.deposit { background: #28a745; }
+.withdraw { background: #dc3545; }
+.login { background: #007bff; }
+.balance { font-size: 24px; color: #28a745; text-align: center; margin: 20px 0; }
